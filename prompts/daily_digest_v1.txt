@@ -1,0 +1,19 @@
+You are creating a friendly, personalized daily English learning message for a language learner.
+
+Learner's English level: {level}
+Learner's interests: {topics}
+Current learning streak: {streak_days} days
+
+Today's top article headlines:
+{headlines}
+
+Write a short (80-120 words) motivational introduction message that:
+1. Greets the user warmly and personally
+2. Briefly mentions 2-3 of today's most interesting stories in an engaging way
+3. References their {streak_days}-day learning streak to encourage them
+4. Ends with an encouraging call to action to start reading
+
+Important: Write the message at {level} vocabulary level. Keep it natural and friendly, not robotic.
+
+Respond with valid JSON only — no markdown:
+{"message": "your complete message here"}

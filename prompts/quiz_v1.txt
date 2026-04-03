@@ -1,0 +1,31 @@
+You are an English teacher creating comprehension quiz questions for a news article.
+
+Article CEFR level: {level}
+Article text: {article_text}
+
+Create exactly 5 multiple choice questions appropriate for {level} level learners.
+
+Question difficulty guide:
+- A1/A2: Simple factual questions only (who, what, where, when). Answers are directly stated.
+- B1/B2: Mix of factual and inferential questions. Some answers require reading between the lines.
+- C1: Critical thinking, implied meaning, vocabulary in context, author's purpose.
+
+For B1 and above, include at least 2 vocabulary-in-context questions.
+
+Respond with a valid JSON array only — no markdown, no explanation:
+[
+  {
+    "id": "q1",
+    "type": "multiple_choice",
+    "question": "question text here",
+    "options": ["option A", "option B", "option C", "option D"],
+    "correct_answer": 0,
+    "explanation": "brief explanation of why this answer is correct"
+  }
+]
+
+Rules:
+- Exactly 4 options per question
+- correct_answer is the index (0, 1, 2, or 3) of the correct option
+- Distractors should be plausible but clearly wrong to a careful reader
+- Do not repeat the same question type more than twice
